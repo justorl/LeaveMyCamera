@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "leavemycamera",
+  "version": "1.0.0",
+  "name": "LeaveMyCamera",
+  "description": "Legacy CameraUtils?",
+  "authors": ["o_orl"],
+  "contact": {
+    "homepage": "https://pu-lse.ru/"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/leavemycamera/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pulse.leavemycamera.client.LeaveMyCameraClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "leavemycamera.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric": "*",
+    "minecraft": ">=1.21"
+  }
+}
